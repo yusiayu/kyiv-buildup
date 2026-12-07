@@ -81,8 +81,8 @@ for date, img in zone:
 - 10 m resolution shows built-up areas, not single houses.
 
 ## Team
-- Yuliana [Surname]: data and preparation (`prepare.py`, Stage 1)
-- Sofia [Surname]: built-up mask (2.1)
-- Kateryna [Surname]: green mask and change map (2.2)
-- Vladyslava [Surname]: analysis and plots (Stage 3)
-- Bohdan [Surname]: text, mask checks, `Main.ipynb`
+- Yuliana Panchuk: data and preparation (`prepare.py`, Stage 1)
+- Sofia Lesiuk: built-up mask (2.1)
+- Kateryna Kyrychenko: green mask and change map (2.2)
+- Vladyslava Bondarenko: analysis and plots (Stage 3)
+- Bohdan Krekhovetskyi: text, mask checks, `Main.ipynb`
