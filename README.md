@@ -43,7 +43,7 @@ Contains modified Copernicus Sentinel data (2017–2026).
 1. `prepare.py` brings every image to 10 m/pixel, crops empty edges with one box per zone, and rejects images with more than 2 % cloud.
 2. `harmonize` matches each image's colour histogram to 2024, so years are comparable.
 3. `built_mask` and `green_mask` select built-up and green pixels by HSV thresholds plus morphological cleaning.
-4. Area = pixel count × 100 m². Growth is compared year to year and as a linear trend.
+4. Area = pixel count × 100 m². Growth is compared year to year and as a linear trend
 
 ## Repository structure
 | File | What it does |
